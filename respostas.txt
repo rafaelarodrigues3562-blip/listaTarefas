@@ -3,3 +3,5 @@ principal e o status dos meus
 commits 
 
 4988cbc (HEAD -> master) feat: cria arquivo README inicialEvidência
+
+R: o git diff mostra as diferenças do meu ultimo commit para o meu trabalho atual.
