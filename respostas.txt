@@ -5,3 +5,5 @@ commits
 4988cbc (HEAD -> master) feat: cria arquivo README inicialEvidência
 
 R: o git diff mostra as diferenças do meu ultimo commit para o meu trabalho atual.
+R: o git log mostra as informações detalhadamente de tudo que foi feito, ja o git oneline mostra de uma forma mais resumida e direta.
+R: mostra as informações do autor e o ultimo commit.

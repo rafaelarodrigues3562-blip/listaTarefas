@@ -1,0 +1,6 @@
+5 aprendizados:
+1 git config --global user.name(serve para definir seu nome e identifica-lo)
+2 git commit -m(cria um commit com uma mensagem)
+3 git -v (mostra qual versão esta instalada no meu windows)
+4 git add . (adiciona os arquivos ao stage)
+5 git status (mostra o resultado dos arquivos)
